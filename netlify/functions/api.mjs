@@ -16,19 +16,8 @@ export default async (req) => {
   try {
     if(req.method!=="POST")return json({error:"Method not allowed"},405);
     const body=await req.json();const action=body.action;const s=db();
-    if(action==="status"){const admin=await s.get("auth/admin",{type:"json"});return json({needsSetup:!admin,setupReady:!!process.env.ADMIN_SETUP_CODE,authenticated:await session(req)})}
+    if(action==="status"){let admin=await s.get("auth/admin",{type:"json"});if(!admin&&typeof process.env.ADMIN_INITIAL_PASSWORD==="string"&&process.env.ADMIN_INITIAL_PASSWORD.length>=12){const salt=randomBytes(16).toString("hex");const passwordHash=scryptSync(process.env.ADMIN_INITIAL_PASSWORD,salt,64).toString("hex");const saved=await s.setJSON("auth/admin",{email:ADMIN_EMAIL,salt,passwordHash,createdAt:Date.now()},{onlyIfNew:true});admin=saved.modified?{email:ADMIN_EMAIL}:await s.get("auth/admin",{type:"json"});}return json({needsSetup:!admin,setupReady:false,authenticated:await session(req)})}
     if(action==="auth")return json({authenticated:await session(req)});
-    if(action==="register"){
-      const admin=await s.get("auth/admin",{type:"json"});
-      if(admin)return json({error:"بەڕێوەبەر پێشتر تۆمار کراوە؛ بچۆ ژوورەوە."},409);
-      const code=String(body.setupCode||"");const secret=String(process.env.ADMIN_SETUP_CODE||"");
-      if(secret.length<20||!safeEqual(code,secret))return json({error:"کۆدی دامەزراندن هەڵەیە یان لە Netlify دانەنراوە."},403);
-      if(String(body.email||"").toLowerCase()!==ADMIN_EMAIL||typeof body.password!=="string"||body.password.length<12)return json({error:"ئیمەیڵ دەبێت hnato566@gmail.com بێت و وشەی نهێنی لانیکەم ١٢ پیت بێت."},400);
-      const salt=randomBytes(16).toString("hex");const passwordHash=scryptSync(body.password,salt,64).toString("hex");
-      const saved=await s.setJSON("auth/admin",{email:ADMIN_EMAIL,salt,passwordHash,createdAt:Date.now()},{onlyIfNew:true});
-      if(!saved.modified)return json({error:"بەڕێوەبەر پێشتر تۆمار کراوە."},409);
-      const token=await issueSession();return json({ok:true},200,{"Set-Cookie":cookie(token)});
-    }
     if(action==="login"){
       const admin=await s.get("auth/admin",{type:"json"});
       if(!admin||String(body.email||"").toLowerCase()!==ADMIN_EMAIL||typeof body.password!=="string")return json({error:"ئیمەیڵ یان وشەی نهێنی هەڵەیە."},401);
