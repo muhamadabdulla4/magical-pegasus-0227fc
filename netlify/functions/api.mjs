@@ -16,7 +16,7 @@ export default async (req) => {
   try {
     if(req.method!=="POST")return json({error:"Method not allowed"},405);
     const body=await req.json();const action=body.action;const s=db();
-    if(action==="status"){const admin=await s.get("auth/admin",{type:"json"});return json({needsSetup:!admin,authenticated:await session(req)})}
+    if(action==="status"){return json({authenticated:await session(req)})}
     if(action==="auth")return json({authenticated:await session(req)});
     if(action==="login"){
       if(String(body.email||"").trim().toLowerCase()!==ADMIN_EMAIL||typeof body.password!=="string"||body.password.length<8)return json({error:"ئیمەیڵ یان وشەی نهێنی هەڵەیە. وشەی نهێنی دەبێت لانیکەم ٨ پیت بێت."},401);
