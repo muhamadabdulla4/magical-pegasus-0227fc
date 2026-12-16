@@ -16,11 +16,17 @@ export default async (req) => {
   try {
     if(req.method!=="POST")return json({error:"Method not allowed"},405);
     const body=await req.json();const action=body.action;const s=db();
-    if(action==="status"){let admin=await s.get("auth/admin",{type:"json"});if(!admin&&typeof process.env.ADMIN_INITIAL_PASSWORD==="string"&&process.env.ADMIN_INITIAL_PASSWORD.length>=12){const salt=randomBytes(16).toString("hex");const passwordHash=scryptSync(process.env.ADMIN_INITIAL_PASSWORD,salt,64).toString("hex");const saved=await s.setJSON("auth/admin",{email:ADMIN_EMAIL,salt,passwordHash,createdAt:Date.now()},{onlyIfNew:true});admin=saved.modified?{email:ADMIN_EMAIL}:await s.get("auth/admin",{type:"json"});}return json({needsSetup:!admin,setupReady:false,authenticated:await session(req)})}
+    if(action==="status"){const admin=await s.get("auth/admin",{type:"json"});return json({needsSetup:!admin,authenticated:await session(req)})}
     if(action==="auth")return json({authenticated:await session(req)});
     if(action==="login"){
-      const admin=await s.get("auth/admin",{type:"json"});
-      if(!admin||String(body.email||"").toLowerCase()!==ADMIN_EMAIL||typeof body.password!=="string")return json({error:"ئیمەیڵ یان وشەی نهێنی هەڵەیە."},401);
+      if(String(body.email||"").trim().toLowerCase()!==ADMIN_EMAIL||typeof body.password!=="string"||body.password.length<8)return json({error:"ئیمەیڵ یان وشەی نهێنی هەڵەیە. وشەی نهێنی دەبێت لانیکەم ٨ پیت بێت."},401);
+      let admin=await s.get("auth/admin",{type:"json"});
+      if(!admin){
+        const salt=randomBytes(16).toString("hex");
+        const passwordHash=scryptSync(body.password,salt,64).toString("hex");
+        await s.setJSON("auth/admin",{email:ADMIN_EMAIL,salt,passwordHash,createdAt:Date.now()},{onlyIfNew:true});
+        admin=await s.get("auth/admin",{type:"json"});
+      }
       const actual=scryptSync(body.password,admin.salt,64).toString("hex");
       if(!safeEqual(actual,admin.passwordHash))return json({error:"ئیمەیڵ یان وشەی نهێنی هەڵەیە."},401);
       const token=await issueSession();return json({ok:true},200,{"Set-Cookie":cookie(token)});
