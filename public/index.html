@@ -120,7 +120,53 @@ footer span{padding:9px 18px;border-inline-start:1px solid #b58a00}
  footer span{padding:7px 8px;font-size:12px}
 }
 @media(max-width:360px){.logo{font-size:21px}.logo .nato-compass{width:36px;height:36px}}
-</style></head><body>
+</style><style id="nato-tactical-visual-finish">
+/* Presentation-only finish: preserve all existing HTML, data, and JavaScript. */
+:root{--bg:#080a0b;--card:#15191b;--line:#343a3c;--y:#f2b900;--t:#f5f5f2;--m:#b8bbb8}
+body{background-color:var(--bg);color:var(--t);background-image:linear-gradient(135deg,rgba(242,185,0,.035) 1px,transparent 1px),linear-gradient(45deg,rgba(242,185,0,.025) 1px,transparent 1px);background-size:34px 34px}
+header{position:sticky;z-index:10;isolation:isolate;background:rgba(7,9,10,.96);border-bottom:2px solid var(--y);box-shadow:0 8px 26px #0009}
+.logo{letter-spacing:.025em;text-shadow:0 2px 12px #000}
+.logo .nato-compass{filter:drop-shadow(0 0 8px rgba(242,185,0,.22))}
+#q{color:var(--t);background:#111517;border-color:#45413a}
+#q:focus{border-color:var(--y);box-shadow:0 0 0 3px rgba(242,185,0,.14)}
+button{transition:transform .18s ease,border-color .18s ease,background .18s ease,box-shadow .18s ease}
+button:active{transform:translateY(1px)}
+.hero{min-height:clamp(430px,52vw,700px);background-color:#111;box-shadow:inset 0 -45px 70px #0008}
+.hero::before{background:linear-gradient(90deg,rgba(0,0,0,.08),rgba(0,0,0,.22) 42%,rgba(0,0,0,.78)),linear-gradient(0deg,rgba(0,0,0,.52),transparent 58%)}
+.hero>div{border-inline-end:4px solid var(--y);border-inline-start:0;background:linear-gradient(270deg,rgba(0,0,0,.62),rgba(0,0,0,.12));box-shadow:0 12px 35px #0003}
+.hero h1{letter-spacing:.015em}
+#cats{position:relative;z-index:1}
+#cats button{box-shadow:inset 0 1px #ffffff0b,0 4px 12px #0003}
+main.grid{align-items:stretch}
+.p{position:relative;gap:7px;background:linear-gradient(155deg,#1b2022,#101314 78%);border:1px solid #353b3d;box-shadow:0 9px 24px #0006}
+.p:hover{border-color:var(--y);box-shadow:0 15px 34px #0009,0 0 0 1px #f2b90022}
+.p img{background:#202527;border-color:#343a3c}
+.p h3{min-height:2.8em}
+.p strong{color:#ffd04a;text-shadow:0 1px 8px #f2b90018}
+.p button.y{box-shadow:0 5px 14px #0005}
+footer{background:#07090a;border-top:2px solid var(--y)}
+footer span{display:inline-flex;align-items:center;justify-content:center;min-height:38px}
+.wa{font-weight:900;box-shadow:0 7px 24px #0009,0 0 0 1px #f2b90035}
+dialog{background:linear-gradient(145deg,#191e20,#0e1112);border-color:#9a7600}
+dialog h2{color:#ffd04a}
+:focus-visible{outline:2px solid var(--y);outline-offset:3px}
+@media(max-width:700px){
+ header{box-shadow:0 6px 20px #000a}
+ .hero{min-height:clamp(390px,112vw,510px);background-position:48% center}
+ .hero::before{background:linear-gradient(0deg,rgba(0,0,0,.82),rgba(0,0,0,.08) 78%),linear-gradient(90deg,rgba(0,0,0,.08),rgba(0,0,0,.28))}
+ .hero>div{width:100%;background:linear-gradient(270deg,rgba(0,0,0,.66),rgba(0,0,0,.12));border-inline-end:3px solid var(--y)}
+ main.grid{padding:13px 10px 24px;gap:10px}
+ .p{border-radius:5px;padding:7px;gap:5px}
+ .p img{aspect-ratio:1/1}
+ .p h3{min-height:3em}
+ footer{border-top-width:2px}
+}
+@media(min-width:701px){
+ header{padding-inline:clamp(20px,5vw,76px)}
+ main.grid{padding-inline:clamp(22px,4vw,60px)}
+}
+</style>
+</head><body>
 <header><div class="logo"><svg class="nato-compass" width="58" height="58" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="38" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M50 3L57 43 97 50 57 57 50 97 43 57 3 50 43 43Z" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M50 9L55 45 91 50 55 55 50 91 45 55 9 50 45 45Z" fill="currentColor"/><path d="M50 9V91M9 50H91" stroke="#08090a" stroke-width="1.6"/></svg><span>NATO<br><b>TACTICAL</b></span></div>
 <input id="q" type="search" placeholder="گەڕان بۆ کاڵا…"><button id="mb">بەڕێوەبەر</button><button class="y" id="cb">سەبەتە (<span id="cn">0</span>)</button></header>
 <div class="hero"><div><h1>NATO <b>TACTICAL</b></h1><p>Be Ready. Be Tactical.</p></div></div>
