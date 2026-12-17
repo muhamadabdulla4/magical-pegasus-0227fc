@@ -23,6 +23,135 @@ dialog{background:var(--card);color:var(--t);border:1px solid var(--line);border
 #cats{display:flex;gap:6px;overflow-x:auto;padding:12px 14px 0}#cats button{white-space:nowrap}canvas{width:100%;border-radius:8px;background:#fff1;margin-top:8px}input[type=range]{padding:0}
 .sw{display:flex;gap:5px;justify-content:center;padding:2px}.sw button,.p .sw button{width:22px;height:22px;margin:0;padding:0;border-radius:50%;border:1px solid #888}.sw button[aria-pressed=true]{outline:2px solid var(--y);outline-offset:1px}
 .sz{display:flex;gap:4px;justify-content:center;flex-wrap:wrap}.p .sz button{margin:0;padding:2px 8px;font-size:12px}.sz button[aria-pressed=true]{background:var(--y);color:#111}.r .full{width:100%;flex:none}.r label{margin:0}.r label input{width:100px}.r .full input{width:100%}.r .ck{display:inline-block;margin:6px}.r .ck input{width:auto}
+
+/* NATO TACTICAL responsive visual theme — CSS only */
+:root{--bg:#08090a;--card:#151719;--line:#343638;--y:#f5bd00;--t:#f5f5f2;--m:#b5b6b3}
+html{scroll-behavior:smooth}
+body{
+ background-color:#08090a;color:#f5f5f2;
+ background-image:linear-gradient(rgba(245,189,0,.025) 1px,transparent 1px),linear-gradient(90deg,rgba(245,189,0,.025) 1px,transparent 1px);
+ background-size:42px 42px;
+}
+header{
+ min-height:76px;padding:10px clamp(14px,3vw,42px);
+ gap:14px;background:rgba(4,5,6,.97);
+ border-bottom:2px solid #e7b000;
+ box-shadow:0 8px 28px rgba(0,0,0,.48);
+ backdrop-filter:blur(16px);
+}
+.logo{font-size:clamp(23px,2.2vw,32px);letter-spacing:.02em;line-height:.92}
+.logo b,h1 b{color:#f5bd00}
+#q{min-height:42px;border:1px solid #484437;background:#171819;color:#fff}
+button,input{border-radius:3px;transition:background .18s,border-color .18s,transform .18s}
+button{min-height:40px}
+button:hover{border-color:#f5bd00}
+.y{background:#f5bd00;color:#08090a;border:1px solid #f5bd00;font-weight:900}
+.y:hover{background:#ffd21a}
+.hero{
+ min-height:clamp(410px,48vw,660px);
+ display:flex;align-items:center;
+ padding:clamp(36px,6vw,88px);
+ border-bottom:3px solid #e7b000;
+ background-position:center 43%;
+ background-size:cover;
+ position:relative;isolation:isolate;
+}
+.hero::before{
+ content:"";position:absolute;inset:0;z-index:-1;
+ background:linear-gradient(90deg,rgba(0,0,0,.88) 0%,rgba(0,0,0,.60) 43%,rgba(0,0,0,.10) 100%),linear-gradient(0deg,rgba(0,0,0,.35),transparent 45%);
+}
+.hero>div{max-width:min(760px,72%);padding:clamp(18px,3vw,38px);border-inline-start:5px solid #f5bd00;background:rgba(0,0,0,.18)}
+.hero h1{font:900 clamp(54px,8vw,112px)/.92 'Barlow Condensed',Impact,sans-serif;letter-spacing:-.035em;text-shadow:0 5px 25px rgba(0,0,0,.8)}
+.hero p{margin-top:18px;font-size:clamp(16px,2vw,24px);font-weight:800;letter-spacing:.08em;text-transform:uppercase;text-shadow:0 2px 12px #000}
+#cats{
+ display:flex;gap:10px;flex-wrap:wrap;align-items:center;
+ padding:14px clamp(14px,3vw,42px);
+ background:#0d0e0f;border-bottom:1px solid rgba(245,189,0,.45)
+}
+#cats button,#cats a{
+ min-height:42px;padding:9px 16px;border:1px solid #3a3a35;
+ background:#191b1c;color:#eee;border-radius:2px;font-weight:700
+}
+#cats button:hover,#cats a:hover{background:#30290f;border-color:#f5bd00;color:#ffd21a}
+main.grid{
+ width:min(1500px,100%);margin-inline:auto;
+ padding:clamp(16px,3vw,38px);
+ display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,245px),1fr));
+ gap:clamp(12px,1.7vw,24px)
+}
+.p{
+ min-width:0;overflow:hidden;position:relative;
+ padding:14px;background:linear-gradient(145deg,#1b1d1f,#111213);
+ border:1px solid #343638;border-radius:4px;
+ box-shadow:0 12px 30px rgba(0,0,0,.24);
+ transition:transform .2s,border-color .2s,box-shadow .2s
+}
+.p:hover{transform:translateY(-3px);border-color:rgba(245,189,0,.7);box-shadow:0 18px 38px rgba(0,0,0,.38)}
+.p>img{width:100%;height:clamp(190px,20vw,270px);object-fit:cover;background:#222;border:1px solid #333}
+.p h3{font-size:17px;line-height:1.6;margin:8px 0;color:#f7f6f1}
+.p strong{display:block;color:#ffd21a;font-size:18px;margin:6px 0}
+.p button.y{width:100%;margin-top:10px}
+.sw,.sz{display:flex;gap:7px;flex-wrap:wrap;margin:8px 0}
+.sw button{width:27px;height:27px;min-height:27px;padding:0;border:2px solid #aaa;border-radius:50%}
+.sw button[aria-pressed="true"],.sz button[aria-pressed="true"]{outline:2px solid #f5bd00;outline-offset:2px}
+.sz button{min-width:38px;min-height:34px;padding:5px 9px;border:1px solid #555;background:#202224}
+footer{
+ display:flex;justify-content:center;align-items:center;gap:14px 28px;flex-wrap:wrap;
+ padding:22px 18px;background:#08090a;border-top:2px solid #e7b000;color:#eee
+}
+footer span{padding:6px 0}
+.wa{
+ position:fixed;z-index:4;right:18px;bottom:calc(18px + env(safe-area-inset-bottom,0px));
+ padding:13px 20px;background:#f5bd00;color:#090a0b;border:2px solid #08090a;
+ border-radius:3px;font-weight:900;text-decoration:none;box-shadow:0 8px 26px rgba(0,0,0,.48)
+}
+dialog{
+ width:min(680px,calc(100% - 24px));max-height:88dvh;overflow:auto;
+ padding:20px;background:#111315;color:#f5f5f2;border:1px solid #b78d00;border-radius:5px;
+ box-shadow:0 25px 80px rgba(0,0,0,.7)
+}
+dialog::backdrop{background:rgba(0,0,0,.78);backdrop-filter:blur(4px)}
+dialog h2{display:flex;justify-content:space-between;align-items:center;gap:12px;margin:8px 0 16px}
+dialog label{display:block;margin:12px 0;color:#ddd}
+dialog input:not([type=color]):not([type=checkbox]):not([type=file]){display:block;width:100%;min-height:42px;margin-top:6px}
+.r{display:flex;align-items:center;gap:8px;flex-wrap:wrap;padding:9px 0;border-bottom:1px solid #333}
+.r img{width:54px;height:54px;object-fit:cover}
+@media(max-width:700px){
+ header{min-height:62px;padding:8px 11px;gap:8px}
+ .logo{font-size:21px;gap:6px}
+ .logo svg{width:29px;height:33px}
+ #q{order:3;flex:1 0 100%;max-width:none;min-width:0;min-height:42px}
+ header button{min-height:42px;padding:8px 10px}
+ .hero{min-height:480px;padding:24px 16px;background-position:57% center}
+ .hero::before{background:linear-gradient(90deg,rgba(0,0,0,.83),rgba(0,0,0,.36)),linear-gradient(0deg,rgba(0,0,0,.45),transparent 60%)}
+ .hero>div{max-width:100%;padding:16px 14px;border-inline-start-width:4px;background:rgba(0,0,0,.28)}
+ .hero h1{font-size:clamp(48px,13vw,76px);line-height:.96}
+ .hero p{font-size:15px;letter-spacing:.04em}
+ #cats{padding:11px 12px;gap:7px;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:thin}
+ #cats button,#cats a{flex:0 0 auto;min-height:40px;padding:8px 12px}
+ main.grid{padding:14px 11px;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+ .p{padding:9px}
+ .p>img{height:clamp(130px,42vw,205px)}
+ .p h3{font-size:14px;line-height:1.5}
+ .p strong{font-size:15px}
+ .p button{font-size:12px;padding:7px 8px}
+ .sw{gap:5px}
+ .sw button{width:23px;height:23px;min-height:23px}
+ footer{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 12px;padding:18px 13px;text-align:center;font-size:13px}
+ .wa{right:12px;bottom:calc(12px + env(safe-area-inset-bottom,0px));padding:11px 16px}
+ dialog{padding:14px}
+}
+@media(max-width:360px){
+ main.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:7px;padding-inline:8px}
+ .p{padding:7px}
+ .p>img{height:126px}
+ .p h3{font-size:13px}
+ .p button{font-size:11px}
+ .logo{font-size:18px}
+}
+@media(prefers-reduced-motion:reduce){
+ *,*::before,*::after{scroll-behavior:auto!important;transition:none!important;animation:none!important}
+}
 </style></head><body>
 <header><div class="logo"><svg width="34" height="38" viewBox="0 0 34 38" aria-hidden="true"><path d="M17 1l15 6v11c0 10-7 16-15 19C9 34 2 28 2 18V7z" fill="none" stroke="#f5b400" stroke-width="2.5"/><path d="M17 9l3 7h7l-6 5 2 8-6-4-6 4 2-8-6-5h7z" fill="#fff"/></svg><span>NATO<br><b>TACTICAL</b></span></div>
 <input id="q" type="search" placeholder="گەڕان بۆ کاڵا…"><button id="mb" hidden>بەڕێوەبەر</button><button class="y" id="cb">سەبەتە (<span id="cn">0</span>)</button></header>
