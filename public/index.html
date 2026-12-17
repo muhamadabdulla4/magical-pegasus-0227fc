@@ -344,8 +344,68 @@ dialog h2{color:#f5bd00}
  .hero-copy h1{font-size:42px!important}
  .hero-tactical{font-size:29px}
 }
+</style><style id="nato-reference-responsive">
+:root{--nato-yellow:#f4b900}
+header{min-height:78px;gap:12px;padding:10px clamp(10px,2.5vw,34px);flex-wrap:nowrap}
+.logo{flex:0 0 auto}
+.top-links{display:flex;align-items:center;justify-content:center;gap:clamp(8px,1.8vw,26px);flex:1;min-width:0}
+.top-links a{color:#f5f5f2;text-decoration:none;white-space:nowrap;font-weight:800;font-size:clamp(12px,1vw,16px);display:inline-flex;align-items:center;gap:7px;padding:10px 8px;border-radius:7px}
+.top-links a:hover{color:var(--nato-yellow);background:#ffffff0b}
+.language-wrap{display:flex;align-items:center;gap:5px;flex:0 0 auto;color:var(--nato-yellow)}
+#nato-language{background:#101315;color:#fff;border:1px solid var(--nato-yellow);border-radius:7px;padding:8px 10px;min-width:94px;font-weight:800}
+.hero{position:relative;isolation:isolate;min-height:clamp(480px,48vw,700px);background-position:center 42%;background-size:cover;background-repeat:no-repeat;overflow:hidden}
+.hero::after{content:"";position:absolute;z-index:0;top:9%;right:34%;width:clamp(150px,23vw,340px);height:clamp(75px,10vw,145px);opacity:.72;pointer-events:none;background-repeat:no-repeat;background-position:center;background-size:contain;filter:drop-shadow(0 7px 9px #0009);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 420 180'%3E%3Cg fill='%23090b0d' stroke='%23090b0d' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M25 98 Q55 68 130 72 L220 77 Q260 80 286 105 L345 115 Q365 120 374 135 L330 140 L287 130 L245 143 L145 143 L92 128 L42 127Z'/%3E%3Cpath d='M175 76 L206 29 L222 28 L235 81Z'/%3E%3Cpath d='M206 32 L210 8 M211 17 L12 17 M211 17 L410 17' fill='none' stroke-width='5'/%3E%3Cpath d='M350 114 L394 82 L405 85 L382 125Z'/%3E%3Cpath d='M110 135 L90 164 L110 164 L145 141 M265 137 L286 164 L305 164 L292 131'/%3E%3Cpath d='M45 105 L5 96 L12 88 L69 91'/%3E%3C/g%3E%3C/svg%3E")}
+.hero-copy{position:relative;z-index:1}
+.trust-strip{position:relative;z-index:2}
+#cats{scroll-margin-top:90px}
+#man,#one,#cart,#adminLogin{max-height:90dvh;overflow:auto;overscroll-behavior:contain;width:min(94vw,680px);border:1px solid #66500b;border-radius:14px;background:#101315;color:#f5f5f2;padding:clamp(14px,3vw,24px);box-shadow:0 22px 70px #000b}
+#man label,#adminLogin label,#one label{display:block;margin:10px 0;line-height:1.8}
+#man input:not([type=color]),#adminLogin input,#one input{width:100%;min-height:42px}
+#ml{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
+#ml>*{min-width:0}
+#man h2,#one h2,#cart h2{display:flex;align-items:center;justify-content:space-between;gap:8px;color:var(--nato-yellow);font-size:clamp(17px,2vw,22px);margin:10px 0}
+#man h2 button,#one h2 button,#cart h2 button{font-size:13px;padding:7px 10px}
+#cl{display:grid;gap:10px}
+#cart #order{background:var(--nato-yellow);color:#111;font-weight:900;border-radius:9px;padding:13px}
+footer{scroll-margin-top:90px}
+@media(max-width:760px){
+ header{display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:8px;padding:9px 10px}
+ .logo{font-size:21px!important;grid-column:1}
+ .logo .nato-compass{width:42px;height:42px}
+ .language-wrap{grid-column:3;grid-row:1}
+ #nato-language{min-width:78px;padding:7px 6px;font-size:12px}
+ .top-links{grid-column:1/-1;grid-row:2;order:2;justify-content:space-between;width:100%;gap:2px;border-top:1px solid #39332a;padding-top:5px}
+ .top-links a{font-size:12px;padding:7px 5px;gap:4px}
+ #q{grid-column:1/-1;grid-row:3;width:100%;max-width:none;min-width:0;min-height:40px}
+ #mb,#cb{grid-row:1;grid-column:2;font-size:12px;padding:8px 9px}
+ #cb{grid-column:2;grid-row:1;transform:translateY(43px);margin-inline-start:0}
+ #mb{transform:translateY(0);margin-inline-end:0}
+ .hero{min-height:clamp(430px,112vw,570px);background-position:38% center;background-size:cover}
+ .hero::after{right:20%;top:10%;width:150px;height:80px;opacity:.68}
+ .hero-copy{max-width:52%;margin-inline-start:auto}
+ .trust-strip{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px;padding:10px}
+ .trust-item{min-width:0;justify-content:center}
+ .trust-strip .wa{grid-column:1/-1;width:100%;text-align:center}
+ main.grid{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:9px!important;padding:10px!important}
+ .p{min-width:0!important;overflow:hidden}
+ .p img{width:100%;height:auto;aspect-ratio:4/4;object-fit:cover}
+ #man,#one,#cart,#adminLogin{width:calc(100vw - 18px);max-width:none;max-height:calc(100dvh - 18px);padding:13px}
+ #ml{grid-template-columns:1fr}
+ #man button,#one button,#adminLogin button{min-height:40px}
+}
+@media(max-width:390px){
+ .top-links a{font-size:11px;padding-inline:3px}
+ .top-links a span{display:inline}
+ .hero-copy{max-width:55%}
+ main.grid{gap:7px!important;padding:7px!important}
+}
+@media(min-width:761px){
+ header #mb,header #cb{white-space:nowrap}
+ .hero-copy{max-width:min(48%,650px)}
+}
 </style></head><body>
-<header><div class="logo"><svg class="nato-compass" width="58" height="58" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="38" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M50 3L57 43 97 50 57 57 50 97 43 57 3 50 43 43Z" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M50 9L55 45 91 50 55 55 50 91 45 55 9 50 45 45Z" fill="currentColor"/><path d="M50 9V91M9 50H91" stroke="#08090a" stroke-width="1.6"/></svg><span>NATO<br><b>TACTICAL</b></span></div>
+<header id="top"><div class="logo"><svg class="nato-compass" width="58" height="58" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="38" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M50 3L57 43 97 50 57 57 50 97 43 57 3 50 43 43Z" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M50 9L55 45 91 50 55 55 50 91 45 55 9 50 45 45Z" fill="currentColor"/><path d="M50 9V91M9 50H91" stroke="#08090a" stroke-width="1.6"/></svg><span>NATO<br><b>TACTICAL</b></span></div>
+<div class="top-links" aria-label="Main navigation"><a href="#top" data-base="home">⌂ <span>ماڵەوە</span></a><a href="#cats" data-base="products">▦ <span>بەرهەمەکان</span></a><a href="#cart" id="nav-cart">🛒 <span>سەبەتە</span></a><a href="#about" data-base="about">ⓘ <span>دەربارە</span></a></div><label class="language-wrap" aria-label="Language"><span class="language-symbol">文</span><select id="nato-language" aria-label="Choose language"><option value="ckb">کوردی</option><option value="ar">العربية</option><option value="en">English</option></select></label>
 <input id="q" type="search" placeholder="گەڕان بۆ کاڵا…"><button id="mb">بەڕێوەبەر</button><button class="y" id="cb">سەبەتە (<span id="cn">0</span>)</button></header>
 <div class="hero" aria-label="NATO Tactical banner">
   <div class="hero-copy">
@@ -362,7 +422,7 @@ dialog h2{color:#f5bd00}
   <a class="wa" id="wa" target="_blank" rel="noopener">پەیوەندی بە واتسئاپ</a>
 </div>
 <nav id="cats"></nav><main class="grid" id="g"></main>
-<footer><span>گەیاندنی خێرا بۆ هەموو ناوچەکان</span><span>گەرەنتی دڵنیایی</span><span>گەڕاندنەوەی کاڵا لە ماوەی ١٤ ڕۆژدا</span><span>پشتگیری 24/7</span></footer>
+<footer id="about"><span>گەیاندنی خێرا بۆ هەموو ناوچەکان</span><span>گەرەنتی دڵنیایی</span><span>گەڕاندنەوەی کاڵا لە ماوەی ١٤ ڕۆژدا</span><span>پشتگیری 24/7</span></footer>
 
 <dialog id="cart"><h2>سەبەتە<button data-x>داخستن</button></h2><div id="cl"></div><h2 id="tot"></h2><a id="order" class="wa" style="position:static;display:block;text-align:center;margin-top:10px" target="_blank" rel="noopener">ناردنی داواکاری بە وەتسئاپ</a></dialog>
 <dialog id="adminLogin"><h2 id="loginTitle">چوونەژوورەوەی بەڕێوەبەر</h2><p id="loginInfo">تەنیا بەڕێوەبەری NATO Tactical دەتوانێت بچێتە ژوورەوە.</p><form id="adminForm"><label>ئیمەیڵ<input id="adminEmail" type="email" value="hnato566@gmail.com" readonly dir="ltr"></label><label>وشەی نهێنی<input id="adminPassword" type="password" minlength="12" autocomplete="new-password" required></label><p id="adminError" role="status"></p><p style="display:flex;gap:8px"><button class="y" id="adminSubmit" type="submit">چوونەژوورەوە</button><button type="button" data-login-close>داخستن</button></p></form></dialog>
@@ -465,4 +525,40 @@ render();
  const s=await db.doc("shop/data").get();if(s.exists){const d=s.data();items=structuredClone(d.items);custom=structuredClone(d.colors||[]);setColors(custom);if(!d.v)items.push(...E.map(x=>({...x})));if(!(d.v>=3))items=items.map(x=>({...x,p:d.v||!E.some(e=>e.id==x.id)?iq(x.p):x.p}));items.forEach(x=>{if(x.p>=10000000)x.p=Math.round(x.p/1680)});items=items.filter(x=>!OLD.includes(x.id));phone=String(d.phone||"").replace(/\D/g,"")}render();
  (await db.collection("shop").limit(500).get()).docs.forEach(m=>{const v=String(m.data().data||"");if(m.id.startsWith("img_")&&v.startsWith("data:image/"))imgs[m.id.slice(4)]=v});render();
  if(await user?.isOwner()){own=true;$("mb").hidden=false;render()}}catch(e){}})();
+</script><script id="nato-language-switcher">
+(()=>{const select=document.getElementById('nato-language');if(!select)return;
+const base={
+'ماڵەوە':['الرئيسية','Home'],'بەرهەمەکان':['المنتجات','Products'],'سەبەتە':['السلة','Cart'],'دەربارە':['حول الموقع','About'],
+'بەڕێوەبەر':['المدير','Manager'],'سەبەتە (':['السلة (','Cart ('],'گەڕان بۆ کاڵا…':['ابحث عن منتج…','Search products…'],
+'READY FOR ANY MISSION':['جاهز لكل مهمة','READY FOR ANY MISSION'],'پەیوەندی بە واتسئاپ':['تواصل عبر واتساب','Contact on WhatsApp'],
+'HIGH QUALITY':['جودة عالية','HIGH QUALITY'],'FAST DELIVERY':['توصيل سريع','FAST DELIVERY'],'OUTDOOR READY':['جاهز للرحلات','OUTDOOR READY'],'24/7 SUPPORT':['دعم على مدار الساعة','24/7 SUPPORT'],
+'گەیاندنی خێرا بۆ هەموو ناوچەکان':['توصيل سريع لجميع المناطق','Fast delivery to all areas'],'گەرەنتی دڵنیایی':['ضمان موثوق','Trusted guarantee'],'گەڕاندنەوەی کاڵا لە ماوەی ١٤ ڕۆژدا':['إرجاع خلال 14 يومًا','14-day returns'],'پشتگیری 24/7':['دعم 24/7','24/7 support'],
+'داخستن':['إغلاق','Close'],'بەشی بەڕێوەبەر':['لوحة المدير','Manager dashboard'],'ژمارەی وەتسئاپ (بە کۆدی وڵات، بۆ نموونە 9647501234567)':['رقم واتساب (مع رمز الدولة، مثال 9647501234567)','WhatsApp number (with country code, e.g. 9647501234567)'],
+'ڕەنگی تایبەت':['لون مخصص','Custom color'],'ناوی ڕەنگ (بۆ نموونە سوور)':['اسم اللون (مثال: أحمر)','Color name (e.g. red)'],'زیادکردنی ڕەنگ':['إضافة لون','Add color'],
+'کاڵاکان':['المنتجات','Products'],'ناوی کاڵای نوێ':['اسم منتج جديد','New product name'],'نرخ (دینار)':['السعر (دينار)','Price (IQD)'],'دانە لە کۆگا':['الكمية في المخزن','Stock quantity'],
+'قیاسەکان (دوگمەیەک دابگرە یان خۆت بنووسە)':['المقاسات (اختر أو اكتب بنفسك)','Sizes (choose or type)'],'جلوبەرگ':['ملابس','Clothing'],'پێڵاو':['أحذية','Shoes'],'کڵاو':['قبعة','Cap'],'بێ قیاس':['بلا مقاس','No size'],
+'وێنە':['صورة','Image'],'زیادکردنی کاڵا':['إضافة المنتج','Add product'],'پاشەکەوتکردن':['حفظ التغييرات','Save changes'],'پاشەکەوت کرا ✓':['تم الحفظ ✓','Saved ✓'],
+'چوونەژوورەوەی بەڕێوەبەر':['تسجيل دخول المدير','Manager login'],'تەنیا بەڕێوەبەری NATO Tactical دەتوانێت بچێتە ژوورەوە.':['يسمح بالدخول لمدير NATO Tactical فقط.','Only the NATO Tactical manager can sign in.'],
+'ئیمەیڵ':['البريد الإلكتروني','Email'],'وشەی نهێنی':['كلمة المرور','Password'],'چوونەژوورەوە':['تسجيل الدخول','Sign in'],
+'سەبەتە':['السلة','Cart'],'ناردنی داواکاری بە وەتسئاپ':['إرسال الطلب عبر واتساب','Send order via WhatsApp'],
+'هەموو':['الكل','All'],'پانتۆڵ':['بنطال','Pants'],'پۆتین':['أحذية عسكرية','Boots'],'جلی':['ملابس','Clothing'],'قەمسەڵە':['سترة','Vest'],'چاکەت':['جاكيت','Jacket'],'قراب':['جوارب','Socks']
+};
+const idx={ckb:0,ar:0,en:1};
+const reverse=(lang)=>{const o={};for(const [k,v] of Object.entries(base))o[v[lang==='ar'?0:1]]=v[lang==='ar'?0:1];return o};
+let current='ckb';
+function translate(lang){const old=current;current=lang;const tr=t=>{const raw=t.trim();if(!raw)return t;let key=raw;if(!base[key]){for(const [k,v] of Object.entries(base)){if(v[old=== 'ar'?0:1]===raw||v[old==='en'?1:0]===raw){key=k;break}}}const out=base[key];if(!out)return t;const val=lang==='ckb'?key:out[lang==='ar'?0:1];return t.replace(raw,val)};
+const walk=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);let n;while(n=walk.nextNode()){if(n.parentElement?.closest('script,style,select,option'))continue;n.nodeValue=tr(n.nodeValue)}
+document.documentElement.lang=lang;document.documentElement.dir=lang==='en'?'ltr':'rtl';
+const q=document.getElementById('q');if(q)q.placeholder=lang==='ckb'?'گەڕان بۆ کاڵا…':lang==='ar'?'ابحث عن منتج…':'Search products…';
+document.querySelectorAll('#nato-language option').forEach(o=>{o.textContent=o.value==='ckb'?'کوردی':o.value==='ar'?'العربية':'English'});
+document.querySelectorAll('.top-links a').forEach(a=>{const span=a.querySelector('span');if(span){const key=a.dataset.base;span.textContent=lang==='ckb'?({home:'ماڵەوە',products:'بەرهەمەکان',about:'دەربارە'}[key]||'سەبەتە'):lang==='ar'?({home:'الرئيسية',products:'المنتجات',about:'حول الموقع'}[key]||'السلة'):({home:'Home',products:'Products',about:'About'}[key]||'Cart')}});
+try{localStorage.setItem('nato-site-language',lang)}catch(e){}
+}
+select.addEventListener('change',()=>translate(select.value));
+document.getElementById('nav-cart')?.addEventListener('click',e=>{e.preventDefault();document.getElementById('cart')?.showModal()});
+let saved='ckb';try{saved=localStorage.getItem('nato-site-language')||'ckb'}catch(e){}
+select.value=saved;translate(saved);
+const obs=new MutationObserver(()=>{if(current!=='ckb'){const lang=current;const walk=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);let n;while(n=walk.nextNode()){if(n.parentElement?.closest('script,style,select,option'))continue;const raw=n.nodeValue.trim();if(!raw)continue;for(const [k,v] of Object.entries(base)){if(raw===k){n.nodeValue=n.nodeValue.replace(raw,v[lang==='ar'?0:1]);break}}}}});
+obs.observe(document.body,{childList:true,subtree:true,characterData:true});
+})();
 </script></body></html>
