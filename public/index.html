@@ -23,6 +23,78 @@ dialog{background:var(--card);color:var(--t);border:1px solid var(--line);border
 #cats{display:flex;gap:6px;overflow-x:auto;padding:12px 14px 0}#cats button{white-space:nowrap}canvas{width:100%;border-radius:8px;background:#fff1;margin-top:8px}input[type=range]{padding:0}
 .sw{display:flex;gap:5px;justify-content:center;padding:2px}.sw button,.p .sw button{width:22px;height:22px;margin:0;padding:0;border-radius:50%;border:1px solid #888}.sw button[aria-pressed=true]{outline:2px solid var(--y);outline-offset:1px}
 .sz{display:flex;gap:4px;justify-content:center;flex-wrap:wrap}.p .sz button{margin:0;padding:2px 8px;font-size:12px}.sz button[aria-pressed=true]{background:var(--y);color:#111}.r .full{width:100%;flex:none}.r label{margin:0}.r label input{width:100px}.r .full input{width:100%}.r .ck{display:inline-block;margin:6px}.r .ck input{width:auto}
+
+/* Published Netlify document: NATO TACTICAL visual refresh */
+:root{--bg:#08090a;--card:#151719;--line:#383a3c;--y:#f5bd00;--t:#f5f5f2;--m:#b9bab7}
+html{scroll-behavior:smooth}
+body{background:#08090a;color:#f5f5f2;background-image:linear-gradient(rgba(245,189,0,.025) 1px,transparent 1px),linear-gradient(90deg,rgba(245,189,0,.025) 1px,transparent 1px);background-size:42px 42px}
+header{min-height:82px;padding:12px clamp(18px,4vw,58px);gap:18px;background:rgba(4,5,6,.97);border-bottom:2px solid #f5bd00;box-shadow:0 9px 28px #0009;backdrop-filter:blur(16px)}
+.logo{font-size:clamp(27px,2.6vw,38px);gap:10px;line-height:.92}
+.logo svg{width:48px;height:54px}
+#q{min-height:48px;max-width:360px;border:1px solid #49443a;background:#17191a;color:#fff;border-radius:3px}
+header button{min-height:46px;padding:10px 20px;border-radius:3px}
+button,input{border-radius:3px;transition:background .18s,border-color .18s,transform .18s}
+button:hover{border-color:#ffd21a}
+.y{background:#f5bd00;color:#08090a;border:1px solid #f5bd00;font-weight:900}
+.y:hover{background:#ffd21a}
+.hero{min-height:clamp(560px,58vw,760px);padding:clamp(40px,6vw,88px);align-items:center;justify-content:flex-end;text-align:right;background-position:center 42%;border-bottom:3px solid #f5bd00;position:relative;isolation:isolate}
+.hero::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(0,0,0,.1) 0%,rgba(0,0,0,.32) 48%,rgba(0,0,0,.82) 100%),linear-gradient(0deg,rgba(0,0,0,.35),transparent 48%)}
+.hero>div{width:min(54%,680px);max-width:680px;padding:clamp(20px,3vw,38px);border-inline-start:5px solid #f5bd00;background:rgba(0,0,0,.22);text-align:right}
+.hero h1{font-size:clamp(58px,8.5vw,116px);line-height:.94;letter-spacing:-.025em;text-shadow:0 5px 28px #000}
+.hero p{margin-top:16px;font-size:clamp(18px,2vw,27px);font-weight:800;letter-spacing:.03em;text-shadow:0 2px 14px #000}
+#cats{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;padding:18px clamp(14px,3vw,42px);background:#0c0d0e;border-bottom:1px solid rgba(245,189,0,.45)}
+#cats button{min-height:46px;padding:9px 18px;border:1px solid #383a3b;background:linear-gradient(145deg,#202224,#141516);color:#f4f4f2;border-radius:3px;font-weight:800}
+#cats button:hover{background:#30290f;border-color:#f5bd00;color:#ffd21a}
+main.grid{width:min(1500px,100%);margin-inline:auto;padding:clamp(20px,3vw,42px);grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr));gap:clamp(14px,1.8vw,24px)}
+.p{padding:12px;background:linear-gradient(145deg,#1d1f21,#101112);border:1px solid #383a3b;border-radius:4px;box-shadow:0 12px 32px #0005;transition:transform .2s,border-color .2s,box-shadow .2s}
+.p:hover{transform:translateY(-3px);border-color:rgba(245,189,0,.72);box-shadow:0 18px 38px #0008}
+.p img{width:100%;aspect-ratio:4/3;object-fit:cover;border:1px solid #333;background:#202224}
+.p h3{font-size:16px;line-height:1.65;color:#f7f6f1;padding:4px 8px}
+.p strong{color:#ffd21a;font-size:20px}
+.p button{min-height:42px}
+.p button.y{width:calc(100% - 20px);margin:8px 10px 2px}
+.sw,.sz{gap:7px;padding:8px}
+.sw button,.p .sw button{width:25px;height:25px;min-height:25px;border:2px solid #aaa}
+.sz button{min-height:34px;padding:4px 10px;border:1px solid #555;background:#202224}
+.sz button[aria-pressed=true]{background:#f5bd00;color:#090a0b}
+footer{justify-content:center;gap:14px 30px;padding:26px 18px 96px;background:#08090a;border-top:2px solid #d6a400;color:#eee}
+.wa{left:auto;right:20px;bottom:calc(20px + env(safe-area-inset-bottom,0px));background:#f5bd00;color:#08090a;border:2px solid #08090a;border-radius:3px;padding:13px 20px;box-shadow:0 8px 26px #0009}
+dialog{background:#111315;color:#f5f5f2;border:1px solid #b78d00;border-radius:5px;box-shadow:0 25px 80px #000b}
+dialog button{min-height:40px}
+@media(max-width:700px){
+ header{min-height:0;padding:12px 12px 14px;gap:9px;display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center}
+ .logo{grid-column:2;grid-row:1;font-size:26px;gap:8px;margin:0;justify-self:end}
+ .logo svg{width:42px;height:46px}
+ #q{grid-column:1;grid-row:2;min-width:0;width:100%;max-width:none;min-height:46px}
+ #mb{grid-column:1;grid-row:1;justify-self:start}
+ #cb{grid-column:2;grid-row:2;min-height:46px;padding:8px 14px;white-space:nowrap}
+ .hero{min-height:500px;padding:24px 16px;background-position:57% center;justify-content:flex-end;align-items:flex-end;text-align:right}
+ .hero::before{background:linear-gradient(90deg,rgba(0,0,0,.08),rgba(0,0,0,.35)),linear-gradient(0deg,rgba(0,0,0,.72),transparent 65%)}
+ .hero>div{width:100%;max-width:100%;padding:16px 14px;border-inline-start:4px solid #f5bd00;background:rgba(0,0,0,.2)}
+ .hero h1{font-size:clamp(49px,12vw,76px);line-height:.98}
+ .hero p{font-size:17px;margin-top:10px}
+ #cats{justify-content:flex-start;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:thin;padding:12px;gap:8px}
+ #cats button{flex:0 0 auto;min-height:42px;padding:8px 14px}
+ main.grid{padding:14px 11px;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+ .p{padding:8px}
+ .p img{aspect-ratio:1/1}
+ .p h3{font-size:13px;line-height:1.55;padding:3px}
+ .p strong{font-size:16px}
+ .p button{font-size:12px;padding:7px 8px;min-height:38px}
+ .sw{gap:5px;padding:5px}
+ .sw button,.p .sw button{width:22px;height:22px;min-height:22px}
+ .sz{gap:4px;padding:5px}
+ .sz button{min-height:30px;padding:3px 7px;font-size:11px}
+ footer{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;padding:18px 12px 100px;text-align:center;font-size:13px}
+ .wa{right:12px;left:auto;bottom:calc(12px + env(safe-area-inset-bottom,0px));padding:11px 16px}
+ dialog{width:calc(100% - 20px);max-height:88dvh;padding:14px}
+}
+@media(max-width:360px){
+ .logo{font-size:22px}.logo svg{width:36px;height:40px}
+ main.grid{gap:7px;padding-inline:8px}
+ .p{padding:6px}.p h3{font-size:12px}.p button{font-size:11px}
+}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
 </style></head><body>
 <header><div class="logo"><svg width="34" height="38" viewBox="0 0 34 38" aria-hidden="true"><path d="M17 1l15 6v11c0 10-7 16-15 19C9 34 2 28 2 18V7z" fill="none" stroke="#f5b400" stroke-width="2.5"/><path d="M17 9l3 7h7l-6 5 2 8-6-4-6 4 2-8-6-5h7z" fill="#fff"/></svg><span>NATO<br><b>TACTICAL</b></span></div>
 <input id="q" type="search" placeholder="گەڕان بۆ کاڵا…"><button id="mb">بەڕێوەبەر</button><button class="y" id="cb">سەبەتە (<span id="cn">0</span>)</button></header>
