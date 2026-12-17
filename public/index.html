@@ -234,7 +234,59 @@ dialog h2{color:#ffd04a}
  main.grid{padding-inline:clamp(22px,4vw,60px)}
 }
 </style>
-</head><body>
+
+<style id="nato-reference-design">
+/* Match the supplied NATO Tactical reference. CSS only: preserve all shop logic. */
+:root{--bg:#08090a;--card:#111315;--line:#3b3520;--y:#f5bd00;--t:#f7f7f4;--m:#c5c5c0}
+body{background:#08090a;color:#f7f7f4}
+header{min-height:106px;padding:10px clamp(12px,4vw,64px);gap:clamp(8px,1.6vw,24px);background:#030303;border-bottom:4px solid #dca900;box-shadow:0 5px 18px #000;display:flex;align-items:center}
+.logo{font-size:clamp(25px,3vw,43px);gap:10px;min-width:max-content}
+.logo .nato-compass{width:clamp(46px,6vw,76px);height:auto;color:#fff}
+.logo b{color:#f5bd00}
+#q{order:2;max-width:230px;min-width:110px;background:#141414;border:1px solid #5d4b14;border-radius:4px}
+#mb{order:4;margin-inline-start:auto;border:1px solid #d8a900;border-radius:8px;background:#080808;color:#f5bd00;font-weight:900;padding:10px 17px}
+#cb{order:3;border-radius:4px;padding:10px 16px}
+.hero{min-height:clamp(420px,43vw,660px);position:relative;overflow:hidden;display:flex;align-items:center;background-color:#242629;background-position:center 42%;background-size:cover;border-bottom:7px solid #dca900;box-shadow:inset 0 -35px 55px #0008}
+.hero:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(0,0,0,.68),rgba(0,0,0,.08) 72%),linear-gradient(0deg,rgba(0,0,0,.18),transparent 45%);pointer-events:none}
+.hero>div{position:relative;z-index:1;direction:ltr;text-align:left;width:58%;margin-inline-start:4%;padding:22px 26px;border:0;background:transparent}
+.hero h1{font-size:clamp(54px,8vw,112px);line-height:.95;text-shadow:0 5px 18px #000;letter-spacing:-.03em}
+.hero h1 b{color:#f5bd00}
+.hero p{font:italic 900 clamp(16px,2vw,26px)/1.2 'Barlow Condensed',sans-serif;letter-spacing:.17em;color:#111;background:#f5bd00;display:inline-block;padding:7px 14px;margin-top:16px}
+#cats{background:#090909;border-top:2px solid #8f7000;border-bottom:2px solid #8f7000;padding:12px clamp(10px,3vw,40px);gap:9px}
+#cats button{background:#171717;color:#f5f5f5;border:1px solid #6c550f;border-radius:3px;font-weight:800;padding:10px 16px}
+#cats button:focus,#cats button:hover{background:#f5bd00;color:#050505}
+main.grid{background:#0a0b0c;padding:24px clamp(10px,4vw,58px);gap:16px}
+.p{background:linear-gradient(145deg,#1a1c1d,#0d0f10);border:1px solid #4c401c;border-radius:4px;box-shadow:0 7px 22px #0008}
+.p:hover{border-color:#f5bd00;transform:translateY(-2px)}
+.p strong{color:#f5bd00}
+.p button{border-radius:3px}
+footer{background:#030303;border-top:4px solid #f5bd00;color:#f5bd00;display:flex;align-items:center;justify-content:space-around;gap:8px;padding:18px 12px 22px;font-weight:900}
+footer span{border-inline-start:1px solid #80620a;padding:8px 14px;text-align:center}
+.wa{background:#f5bd00;color:#050505;border:2px solid #f5bd00;border-radius:4px;font-weight:900;box-shadow:0 5px 18px #0009}
+dialog{background:#111516;color:#f7f7f4;border:2px solid #b98d00;border-radius:6px}
+dialog h2{color:#f5bd00}
+@media(max-width:700px){
+ header{min-height:0;padding:9px 10px;gap:7px}
+ .logo{font-size:22px;gap:5px}
+ .logo .nato-compass{width:38px}
+ #q{order:4;flex:1;max-width:none;min-width:0;width:100%}
+ #mb{order:2;margin-inline-start:auto;padding:8px 10px}
+ #cb{order:3;padding:8px 10px}
+ .hero{min-height:clamp(320px,88vw,440px);background-position:48% center;background-size:auto 100%}
+ .hero:before{background:linear-gradient(0deg,rgba(0,0,0,.55),rgba(0,0,0,.04) 75%)}
+ .hero>div{width:100%;margin:0;padding:12px 14px;align-self:flex-end;margin-bottom:18px}
+ .hero h1{font-size:clamp(39px,10vw,58px)}
+ .hero p{font-size:15px;margin-top:10px}
+ #cats{padding:8px;gap:6px;overflow-x:auto;flex-wrap:nowrap}
+ #cats button{white-space:nowrap;padding:8px 11px}
+ main.grid{padding:12px 8px 22px;gap:9px}
+ .p{padding:7px;min-width:0}
+ .p img{width:100%;object-fit:cover}
+ footer{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));padding:12px 8px 88px;gap:5px}
+ footer span{font-size:11px;padding:7px 4px;border:1px solid #66500e}
+}
+@media(max-width:360px){.logo{font-size:19px}.logo .nato-compass{width:32px}.hero{min-height:300px}}
+</style></head><body>
 <header><div class="logo"><svg class="nato-compass" width="58" height="58" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="38" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M50 3L57 43 97 50 57 57 50 97 43 57 3 50 43 43Z" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M50 9L55 45 91 50 55 55 50 91 45 55 9 50 45 45Z" fill="currentColor"/><path d="M50 9V91M9 50H91" stroke="#08090a" stroke-width="1.6"/></svg><span>NATO<br><b>TACTICAL</b></span></div>
 <input id="q" type="search" placeholder="گەڕان بۆ کاڵا…"><button id="mb">بەڕێوەبەر</button><button class="y" id="cb">سەبەتە (<span id="cn">0</span>)</button></header>
 <div class="hero"><div><h1>NATO <b>TACTICAL</b></h1><p>Be Ready. Be Tactical.</p></div></div>
