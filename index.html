@@ -152,6 +152,37 @@ dialog input:not([type=color]):not([type=checkbox]):not([type=file]){display:blo
 @media(prefers-reduced-motion:reduce){
  *,*::before,*::after{scroll-behavior:auto!important;transition:none!important;animation:none!important}
 }
+
+/* NATO TACTICAL visual theme only; CSS overrides preserve existing markup and scripts */
+header{display:flex;align-items:center;gap:clamp(8px,1.3vw,22px);padding-inline:clamp(12px,3.8vw,64px);background:#050607;border-bottom:3px solid #e6b000}
+.logo{display:flex;align-items:center;gap:10px;font-size:clamp(22px,2.5vw,34px);font-weight:900;letter-spacing:.015em}
+.logo svg{width:clamp(38px,5vw,58px);height:auto;filter:drop-shadow(0 0 7px #f5bd0040)}
+#q{max-width:210px;min-height:42px;border:1px solid #6b5500;background:#111;color:#f7f7f4}
+#mb{border:1px solid #e7b000;background:#08090a;color:#f5bd00;font-weight:800;padding-inline:18px}
+#cb{background:#f5bd00;color:#08090a;font-weight:900;border:1px solid #f5bd00;padding-inline:18px}
+.hero{min-height:clamp(440px,52vw,710px);justify-content:flex-end;align-items:center;text-align:right;direction:rtl;padding:clamp(22px,5vw,70px);background-position:center 42%;border-bottom:4px solid #e7b000}
+.hero::before{background:linear-gradient(270deg,rgba(0,0,0,.88),rgba(0,0,0,.53) 43%,rgba(0,0,0,.08)),linear-gradient(0deg,rgba(0,0,0,.38),transparent 50%)}
+.hero>div{max-width:min(660px,58%);border-inline-start:0;border-inline-end:5px solid #f5bd00;background:rgba(0,0,0,.28);padding:clamp(18px,3vw,34px);text-align:right}
+.hero h1{font-size:clamp(52px,8.5vw,116px);letter-spacing:-.025em}
+.hero p{font-size:clamp(16px,2vw,25px);font-style:italic;letter-spacing:.12em}
+#cats{background:#08090a;border-bottom:2px solid #d9a600;padding-inline:clamp(12px,3.5vw,48px)}
+#cats button{border-radius:2px;text-transform:none}
+main.grid{max-width:1600px}
+.p{border-radius:3px;background:linear-gradient(145deg,#1c1d1e,#101112);border-color:#3a3a36}
+.p>img{border-radius:2px}
+.p strong{color:#ffc400}
+footer{border-top:2px solid #e6b000;background:#050607}
+.wa{background:#f5bd00;color:#090a0b;border:2px solid #090a0b;border-radius:3px;font-weight:900}
+dialog{border-radius:4px}
+@media(max-width:700px){
+ header{display:flex;gap:7px;padding:8px 10px}
+ .logo{font-size:20px}.logo svg{width:31px}
+ #cb,#mb{padding-inline:10px}
+ #q{flex:1 0 100%;max-width:none}
+ .hero{min-height:470px;justify-content:flex-end;align-items:flex-end;text-align:right;padding:18px 13px;background-position:55% center}
+ .hero>div{max-width:100%;padding:14px 12px;border-inline-end-width:4px}
+ .hero h1{font-size:clamp(47px,13vw,76px)}.hero p{font-size:15px}
+}
 </style></head><body>
 <header><div class="logo"><svg width="34" height="38" viewBox="0 0 34 38" aria-hidden="true"><path d="M17 1l15 6v11c0 10-7 16-15 19C9 34 2 28 2 18V7z" fill="none" stroke="#f5b400" stroke-width="2.5"/><path d="M17 9l3 7h7l-6 5 2 8-6-4-6 4 2-8-6-5h7z" fill="#fff"/></svg><span>NATO<br><b>TACTICAL</b></span></div>
 <input id="q" type="search" placeholder="گەڕان بۆ کاڵا…"><button id="mb" hidden>بەڕێوەبەر</button><button class="y" id="cb">سەبەتە (<span id="cn">0</span>)</button></header>
