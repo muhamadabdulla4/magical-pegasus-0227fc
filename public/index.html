@@ -286,13 +286,84 @@ dialog h2{color:#f5bd00}
  footer span{font-size:11px;padding:7px 4px;border:1px solid #66500e}
 }
 @media(max-width:360px){.logo{font-size:19px}.logo .nato-compass{width:32px}.hero{min-height:300px}}
+</style><style id="nato-reference-exact-layout">
+/* Rebuild the hero and service ribbon to match the supplied reference image. */
+.hero{
+ min-height:clamp(430px,42.2vw,650px)!important;
+ padding:0!important;position:relative!important;isolation:isolate!important;
+ display:flex!important;align-items:center!important;justify-content:flex-end!important;
+ background-color:#17191a!important;
+ background-position:24% center!important;background-size:cover!important;
+ border-top:5px solid #d6a500!important;border-bottom:6px solid #d6a500!important;
+ overflow:hidden!important;
+}
+.hero::before{
+ content:""!important;position:absolute!important;inset:0!important;z-index:-1!important;
+ background:linear-gradient(90deg,rgba(0,0,0,.04) 0%,rgba(0,0,0,.06) 40%,rgba(0,0,0,.72) 100%),linear-gradient(0deg,rgba(0,0,0,.24),transparent 45%)!important;
+}
+.hero::after{content:none!important}
+.hero-copy{
+ width:48%!important;max-width:680px!important;margin:0 3.5% 0 0!important;
+ padding:20px 12px!important;text-align:center!important;direction:ltr!important;
+ border:0!important;background:transparent!important;box-shadow:none!important;
+}
+.hero-compass{width:clamp(115px,19vw,270px);margin:0 auto 0;color:#050505;filter:drop-shadow(0 2px 1px #ffffff55)}
+.hero-compass svg{display:block;width:100%;height:auto}
+.hero-copy h1{font:900 clamp(62px,8.4vw,128px)/.82 Arial,sans-serif!important;letter-spacing:-.07em!important;color:#050505!important;text-shadow:0 1px 1px #fff8!important;margin:0!important}
+.hero-tactical{display:block;font:italic 900 clamp(42px,6vw,88px)/.98 Arial,sans-serif;color:#f5bd00;letter-spacing:-.04em;text-shadow:0 3px 7px #000}
+.hero-tagline{display:inline-block!important;margin:12px auto 0!important;padding:7px 14px!important;background:transparent!important;color:#080808!important;font:italic 900 clamp(13px,1.8vw,23px)/1.2 Arial,sans-serif!important;letter-spacing:.17em!important;text-shadow:0 1px 1px #fff9!important}
+.trust-strip{
+ min-height:92px;display:flex;align-items:center;justify-content:space-around;gap:0;
+ padding:10px clamp(8px,2.5vw,36px);background:#050505;color:#f5bd00;
+ border-bottom:5px solid #d4a400;box-shadow:0 5px 18px #0009;
+}
+.trust-item{min-width:0;flex:1;display:flex;align-items:center;justify-content:center;gap:10px;padding:7px 12px;border-right:2px solid #a27b00;text-align:center}
+.trust-item b{font:900 clamp(12px,1.45vw,19px)/1.15 Arial,sans-serif;letter-spacing:.025em}
+.trust-icon{font-size:clamp(23px,3vw,39px);line-height:1;color:#f5bd00}
+.trust-strip .wa{position:static!important;inset:auto!important;display:inline-flex!important;align-items:center;justify-content:center;flex:0 0 auto;margin:0 0 0 12px;padding:12px 17px!important;background:#f5bd00!important;color:#050505!important;border:0!important;border-radius:2px!important;box-shadow:none!important;font-weight:900;white-space:nowrap}
+#cats{border-top:0!important}
+@media(max-width:700px){
+ .hero{min-height:clamp(360px,100vw,490px)!important;background-position:25% center!important;background-size:auto 100%!important}
+ .hero::before{background:linear-gradient(90deg,rgba(0,0,0,.02),rgba(0,0,0,.12) 30%,rgba(0,0,0,.8) 100%),linear-gradient(0deg,rgba(0,0,0,.25),transparent 50%)!important}
+ .hero-copy{width:54%!important;margin-right:2%!important;padding:12px 4px!important}
+ .hero-compass{width:clamp(78px,23vw,135px);margin-bottom:2px}
+ .hero-copy h1{font-size:clamp(43px,12vw,66px)!important}
+ .hero-tactical{font-size:clamp(30px,8vw,47px)}
+ .hero-tagline{font-size:clamp(9px,2.6vw,14px)!important;letter-spacing:.07em!important;padding:5px 6px!important}
+ .trust-strip{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0;padding:7px 6px 9px;min-height:0}
+ .trust-item{min-height:48px;padding:5px 3px;gap:6px;border-right:1px solid #8f6d00;border-bottom:1px solid #8f6d00}
+ .trust-item:nth-child(2n){border-right:0}
+ .trust-item b{font-size:clamp(10px,2.7vw,13px)}
+ .trust-icon{font-size:23px}
+ .trust-strip .wa{grid-column:1/-1;margin:7px 4px 0;padding:10px 12px!important;width:auto}
+}
+@media(max-width:360px){
+ .hero{min-height:350px!important}
+ .hero-copy{width:57%!important}
+ .hero-compass{width:76px}
+ .hero-copy h1{font-size:42px!important}
+ .hero-tactical{font-size:29px}
+}
 </style></head><body>
 <header><div class="logo"><svg class="nato-compass" width="58" height="58" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="38" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M50 3L57 43 97 50 57 57 50 97 43 57 3 50 43 43Z" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M50 9L55 45 91 50 55 55 50 91 45 55 9 50 45 45Z" fill="currentColor"/><path d="M50 9V91M9 50H91" stroke="#08090a" stroke-width="1.6"/></svg><span>NATO<br><b>TACTICAL</b></span></div>
 <input id="q" type="search" placeholder="گەڕان بۆ کاڵا…"><button id="mb">بەڕێوەبەر</button><button class="y" id="cb">سەبەتە (<span id="cn">0</span>)</button></header>
-<div class="hero"><div><h1>NATO <b>TACTICAL</b></h1><p>Be Ready. Be Tactical.</p></div></div>
+<div class="hero" aria-label="NATO Tactical banner">
+  <div class="hero-copy">
+    <div class="hero-compass" aria-hidden="true"><svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="43" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M50 3 59 41 97 50 59 59 50 97 41 59 3 50 41 41Z" fill="currentColor"/><path d="M50 15 54 46 85 50 54 54 50 85 46 54 15 50 46 46Z" fill="#f5bd00"/></svg></div>
+    <h1>NATO</h1><strong class="hero-tactical">TACTICAL</strong>
+    <p class="hero-tagline">READY FOR ANY MISSION</p>
+  </div>
+</div>
+<div class="trust-strip">
+  <div class="trust-item"><span class="trust-icon">⬡</span><b>HIGH QUALITY</b></div>
+  <div class="trust-item"><span class="trust-icon">🚚</span><b>FAST DELIVERY</b></div>
+  <div class="trust-item"><span class="trust-icon">⌁</span><b>OUTDOOR READY</b></div>
+  <div class="trust-item"><span class="trust-icon">◉</span><b>24/7 SUPPORT</b></div>
+  <a class="wa" id="wa" target="_blank" rel="noopener">پەیوەندی بە واتسئاپ</a>
+</div>
 <nav id="cats"></nav><main class="grid" id="g"></main>
 <footer><span>گەیاندنی خێرا بۆ هەموو ناوچەکان</span><span>گەرەنتی دڵنیایی</span><span>گەڕاندنەوەی کاڵا لە ماوەی ١٤ ڕۆژدا</span><span>پشتگیری 24/7</span></footer>
-<a class="wa" id="wa" target="_blank" rel="noopener">وەتسئاپ</a>
+
 <dialog id="cart"><h2>سەبەتە<button data-x>داخستن</button></h2><div id="cl"></div><h2 id="tot"></h2><a id="order" class="wa" style="position:static;display:block;text-align:center;margin-top:10px" target="_blank" rel="noopener">ناردنی داواکاری بە وەتسئاپ</a></dialog>
 <dialog id="adminLogin"><h2 id="loginTitle">چوونەژوورەوەی بەڕێوەبەر</h2><p id="loginInfo">تەنیا بەڕێوەبەری NATO Tactical دەتوانێت بچێتە ژوورەوە.</p><form id="adminForm"><label>ئیمەیڵ<input id="adminEmail" type="email" value="hnato566@gmail.com" readonly dir="ltr"></label><label>وشەی نهێنی<input id="adminPassword" type="password" minlength="12" autocomplete="new-password" required></label><p id="adminError" role="status"></p><p style="display:flex;gap:8px"><button class="y" id="adminSubmit" type="submit">چوونەژوورەوە</button><button type="button" data-login-close>داخستن</button></p></form></dialog>
 <dialog id="man"><h2>بەشی بەڕێوەبەر<button data-x>داخستن</button></h2>
