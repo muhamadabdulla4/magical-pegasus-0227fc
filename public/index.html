@@ -95,8 +95,33 @@ dialog button{min-height:40px}
  .p{padding:6px}.p h3{font-size:12px}.p button{font-size:11px}
 }
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
+
+/* Final NATO Tactical reference-inspired brand pass — presentation only */
+.logo{gap:11px;color:#f7f7f5;font-size:clamp(26px,2.5vw,37px);font-weight:900;letter-spacing:-.035em}
+.logo .nato-compass{flex:0 0 auto;color:#f5bd00;width:54px;height:54px;filter:drop-shadow(0 2px 7px #000)}
+.logo span{line-height:.88}
+.logo b{color:#f5bd00}
+.hero{min-height:clamp(470px,49vw,690px);background-image:linear-gradient(90deg,rgba(0,0,0,.05) 0%,rgba(0,0,0,.12) 43%,rgba(0,0,0,.82) 100%),linear-gradient(0deg,rgba(0,0,0,.5),transparent 48%),var(--hero-image);background-position:center;background-size:cover;border-bottom:4px solid #e6ad00;position:relative;overflow:hidden}
+.hero::after{content:"✦";position:absolute;right:7%;top:5%;font-size:clamp(120px,18vw,245px);line-height:1;color:rgba(245,189,0,.12);text-shadow:0 0 2px rgba(255,255,255,.08);pointer-events:none}
+.hero>div{position:relative;z-index:1;width:min(54%,650px);padding:clamp(18px,3vw,34px);background:linear-gradient(90deg,transparent,rgba(0,0,0,.45));border-inline-end:5px solid #f5bd00;text-align:right}
+.hero h1{font:italic 900 clamp(54px,8vw,112px)/.94 'Barlow Condensed',Impact,sans-serif;letter-spacing:-.035em;color:#fff;text-transform:uppercase}
+.hero h1 b{color:#f5bd00}
+.hero p{font:800 clamp(17px,2vw,26px)/1.35 'Barlow Condensed',Tahoma,sans-serif;color:#fff;letter-spacing:.1em;text-transform:uppercase;margin-top:14px}
+footer{border-top:3px solid #e5b000;background:#050606;color:#f5bd00;font-weight:900}
+footer span{padding:9px 18px;border-inline-start:1px solid #b58a00}
+@media(max-width:700px){
+ .logo{font-size:24px;gap:7px}
+ .logo .nato-compass{width:42px;height:42px}
+ .hero{min-height:490px;background-position:42% center}
+ .hero::after{right:2%;top:5%;font-size:112px}
+ .hero>div{width:100%;max-width:100%;padding:14px 12px;background:linear-gradient(90deg,transparent,rgba(0,0,0,.54));border-inline-end:4px solid #f5bd00}
+ .hero h1{font-size:clamp(47px,12vw,72px)}
+ .hero p{font-size:16px;letter-spacing:.04em}
+ footer span{padding:7px 8px;font-size:12px}
+}
+@media(max-width:360px){.logo{font-size:21px}.logo .nato-compass{width:36px;height:36px}}
 </style></head><body>
-<header><div class="logo"><svg width="34" height="38" viewBox="0 0 34 38" aria-hidden="true"><path d="M17 1l15 6v11c0 10-7 16-15 19C9 34 2 28 2 18V7z" fill="none" stroke="#f5b400" stroke-width="2.5"/><path d="M17 9l3 7h7l-6 5 2 8-6-4-6 4 2-8-6-5h7z" fill="#fff"/></svg><span>NATO<br><b>TACTICAL</b></span></div>
+<header><div class="logo"><svg class="nato-compass" width="58" height="58" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="38" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M50 3L57 43 97 50 57 57 50 97 43 57 3 50 43 43Z" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M50 9L55 45 91 50 55 55 50 91 45 55 9 50 45 45Z" fill="currentColor"/><path d="M50 9V91M9 50H91" stroke="#08090a" stroke-width="1.6"/></svg><span>NATO<br><b>TACTICAL</b></span></div>
 <input id="q" type="search" placeholder="گەڕان بۆ کاڵا…"><button id="mb">بەڕێوەبەر</button><button class="y" id="cb">سەبەتە (<span id="cn">0</span>)</button></header>
 <div class="hero"><div><h1>NATO <b>TACTICAL</b></h1><p>Be Ready. Be Tactical.</p></div></div>
 <nav id="cats"></nav><main class="grid" id="g"></main>
