@@ -403,6 +403,42 @@ footer{scroll-margin-top:90px}
  header #mb,header #cb{white-space:nowrap}
  .hero-copy{max-width:min(48%,650px)}
 }
+</style>
+<style id="nato-reference-final">
+:root{--bg:#050607;--card:#111315;--line:#4b3c12;--y:#f5bd00;--t:#f7f7f4}
+body{background:#050607;color:#f7f7f4}
+header#top{min-height:104px;padding:8px clamp(12px,4vw,62px);display:flex;flex-wrap:nowrap;align-items:center;gap:clamp(8px,1.4vw,22px);background:#030303;border-bottom:4px solid #e0ae00;box-shadow:0 5px 18px #000}
+.logo{flex:0 0 auto;margin:0;font:italic 900 clamp(25px,3vw,42px)/.92 'Barlow Condensed',sans-serif;letter-spacing:.01em}
+.logo .nato-compass{width:clamp(48px,6vw,76px);height:auto}.logo b{color:#f5bd00}
+.top-links{display:flex;align-items:center;justify-content:center;gap:clamp(8px,2vw,30px);flex:1;min-width:0}
+.top-links a{display:flex;align-items:center;gap:8px;white-space:nowrap;color:#f5f5f2;text-decoration:none;font-weight:800;font-size:clamp(13px,1.2vw,17px);padding:12px 10px;border-radius:4px}
+.top-links a:first-child{background:#f5bd00;color:#050505;padding-inline:20px}
+.language-wrap{display:flex;align-items:center;gap:5px;flex:0 0 auto;color:#f5bd00}
+#nato-language{background:#101315;color:#fff;border:1px solid #d7a900;border-radius:5px;padding:8px 9px;min-width:88px;font-weight:800}
+#q{display:none}#mb{flex:0 0 auto;margin:0;border:2px solid #d7a900;border-radius:8px;background:#050505;color:#f5bd00;font-weight:900;padding:10px 17px;white-space:nowrap}#cb{display:none}
+.hero{min-height:clamp(430px,43vw,660px);background-position:center 42%;background-size:cover;border-bottom:7px solid #dca900}
+.hero:before{background:linear-gradient(90deg,rgba(0,0,0,.28),rgba(0,0,0,.03) 70%),linear-gradient(0deg,rgba(0,0,0,.18),transparent 45%)}
+.hero-copy{display:none}
+.trust-strip{display:flex;align-items:center;justify-content:space-around;gap:0;min-height:82px;padding:10px clamp(12px,4vw,56px);background:#030303;border-top:2px solid #e0ae00;border-bottom:3px solid #d7a900}
+.trust-item{flex:1;display:flex;align-items:center;justify-content:center;gap:10px;min-height:48px;color:#f5bd00;font-weight:900;border-inline-end:2px solid #a77e00}
+.trust-icon{font-size:clamp(22px,2.5vw,34px)}.trust-item b{font:900 clamp(12px,1.35vw,19px)/1.05 'Barlow Condensed',sans-serif;letter-spacing:.02em}
+.wa{background:#f5bd00!important;color:#090909!important;border:0!important;border-radius:4px!important;font-weight:900!important;padding:13px 18px!important}
+#cats{background:#090909;border-top:2px solid #8f7000;border-bottom:2px solid #8f7000}main.grid{background:#08090a}
+@media(max-width:760px){
+ header#top{min-height:unset;display:grid;grid-template-columns:auto 1fr auto;gap:7px;padding:8px 10px}
+ .logo{font-size:25px;gap:5px}.logo .nato-compass{width:42px}
+ .top-links{grid-column:1/-1;grid-row:2;justify-content:space-between;gap:2px;width:100%;border-top:1px solid #5a460d;padding-top:6px}
+ .top-links a{font-size:11px;gap:4px;padding:8px 5px}.top-links a:first-child{padding-inline:10px}
+ .language-wrap{grid-column:2;grid-row:1;justify-self:center}
+ #nato-language{min-width:76px;padding:7px 5px;font-size:12px}
+ #mb{grid-column:3;grid-row:1;padding:8px 10px;font-size:12px}
+ .hero{min-height:clamp(310px,88vw,470px);background-position:center center}
+ .trust-strip{display:grid;grid-template-columns:1fr 1fr;gap:0;padding:8px 6px}
+ .trust-item{justify-content:flex-start;padding:8px 7px;border-inline-end:0;border-bottom:1px solid #6c530d;gap:7px}
+ .trust-item:nth-child(odd){border-inline-end:1px solid #6c530d}
+ .trust-item b{font-size:12px}.trust-icon{font-size:22px}
+ .trust-strip .wa{grid-column:1/-1;text-align:center;margin:7px 5px 2px}
+}
 </style></head><body>
 <header id="top"><div class="logo"><svg class="nato-compass" width="58" height="58" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="38" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M50 3L57 43 97 50 57 57 50 97 43 57 3 50 43 43Z" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M50 9L55 45 91 50 55 55 50 91 45 55 9 50 45 45Z" fill="currentColor"/><path d="M50 9V91M9 50H91" stroke="#08090a" stroke-width="1.6"/></svg><span>NATO<br><b>TACTICAL</b></span></div>
 <div class="top-links" aria-label="Main navigation"><a href="#top" data-base="home">⌂ <span>ماڵەوە</span></a><a href="#cats" data-base="products">▦ <span>بەرهەمەکان</span></a><a href="#cart" id="nav-cart">🛒 <span>سەبەتە</span></a><a href="#about" data-base="about">ⓘ <span>دەربارە</span></a></div><label class="language-wrap" aria-label="Language"><span class="language-symbol">文</span><select id="nato-language" aria-label="Choose language"><option value="ckb">کوردی</option><option value="ar">العربية</option><option value="en">English</option></select></label>
@@ -543,22 +579,19 @@ const base={
 'سەبەتە':['السلة','Cart'],'ناردنی داواکاری بە وەتسئاپ':['إرسال الطلب عبر واتساب','Send order via WhatsApp'],
 'هەموو':['الكل','All'],'پانتۆڵ':['بنطال','Pants'],'پۆتین':['أحذية عسكرية','Boots'],'جلی':['ملابس','Clothing'],'قەمسەڵە':['سترة','Vest'],'چاکەت':['جاكيت','Jacket'],'قراب':['جوارب','Socks']
 };
-const idx={ckb:0,ar:0,en:1};
-const reverse=(lang)=>{const o={};for(const [k,v] of Object.entries(base))o[v[lang==='ar'?0:1]]=v[lang==='ar'?0:1];return o};
-let current='ckb';
-function translate(lang){const old=current;current=lang;const tr=t=>{const raw=t.trim();if(!raw)return t;let key=raw;if(!base[key]){for(const [k,v] of Object.entries(base)){if(v[old=== 'ar'?0:1]===raw||v[old==='en'?1:0]===raw){key=k;break}}}const out=base[key];if(!out)return t;const val=lang==='ckb'?key:out[lang==='ar'?0:1];return t.replace(raw,val)};
-const walk=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);let n;while(n=walk.nextNode()){if(n.parentElement?.closest('script,style,select,option'))continue;n.nodeValue=tr(n.nodeValue)}
+const originals=new WeakMap();let current='ckb',applying=false;
+function translated(source,lang){const raw=source.trim();if(!raw)return source;let out=raw;
+for(const [ckb,values] of Object.entries(base)){if(raw===ckb){out=lang==='ckb'?ckb:values[lang==='ar'?0:1];break;}if(raw===values[0]){out=lang==='ckb'?ckb:lang==='ar'?values[0]:values[1];break;}if(raw===values[1]){out=lang==='ckb'?ckb:lang==='ar'?values[0]:values[1];break;}}
+return source.replace(raw,out);}
+function processNode(node,lang,remember){if(!node||node.nodeType!==Node.TEXT_NODE||node.parentElement?.closest('script,style,select,option'))return;if(remember||!originals.has(node))originals.set(node,node.nodeValue);node.nodeValue=translated(originals.get(node)||'',lang);}
+function translate(lang){current=lang;applying=true;const walker=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);let n;while(n=walker.nextNode())processNode(n,lang,true);
 document.documentElement.lang=lang;document.documentElement.dir=lang==='en'?'ltr':'rtl';
 const q=document.getElementById('q');if(q)q.placeholder=lang==='ckb'?'گەڕان بۆ کاڵا…':lang==='ar'?'ابحث عن منتج…':'Search products…';
-document.querySelectorAll('#nato-language option').forEach(o=>{o.textContent=o.value==='ckb'?'کوردی':o.value==='ar'?'العربية':'English'});
-document.querySelectorAll('.top-links a').forEach(a=>{const span=a.querySelector('span');if(span){const key=a.dataset.base;span.textContent=lang==='ckb'?({home:'ماڵەوە',products:'بەرهەمەکان',about:'دەربارە'}[key]||'سەبەتە'):lang==='ar'?({home:'الرئيسية',products:'المنتجات',about:'حول الموقع'}[key]||'السلة'):({home:'Home',products:'Products',about:'About'}[key]||'Cart')}});
-try{localStorage.setItem('nato-site-language',lang)}catch(e){}
-}
-select.addEventListener('change',()=>translate(select.value));
-document.getElementById('nav-cart')?.addEventListener('click',e=>{e.preventDefault();document.getElementById('cart')?.showModal()});
-let saved='ckb';try{saved=localStorage.getItem('nato-site-language')||'ckb'}catch(e){}
-select.value=saved;translate(saved);
-const obs=new MutationObserver(()=>{if(current!=='ckb'){const lang=current;const walk=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);let n;while(n=walk.nextNode()){if(n.parentElement?.closest('script,style,select,option'))continue;const raw=n.nodeValue.trim();if(!raw)continue;for(const [k,v] of Object.entries(base)){if(raw===k){n.nodeValue=n.nodeValue.replace(raw,v[lang==='ar'?0:1]);break}}}}});
-obs.observe(document.body,{childList:true,subtree:true,characterData:true});
+document.querySelectorAll('#nato-language option').forEach(o=>o.textContent=o.value==='ckb'?'کوردی':o.value==='ar'?'العربية':'English');
+document.querySelectorAll('.top-links a').forEach(a=>{const span=a.querySelector('span');if(!span)return;const labels={home:['ماڵەوە','الرئيسية','Home'],products:['بەرهەمەکان','المنتجات','Products'],about:['دەربارە','حول الموقع','About']};const v=labels[a.dataset.base];if(v)span.textContent=v[lang==='ckb'?0:lang==='ar'?1:2];else span.textContent=lang==='ckb'?'سەبەتە':lang==='ar'?'السلة':'Cart';});
+try{localStorage.setItem('nato-site-language',lang)}catch(e){}applying=false;}
+select.addEventListener('change',()=>translate(select.value));let saved='ckb';try{saved=localStorage.getItem('nato-site-language')||'ckb'}catch(e){}select.value=saved;translate(saved);
+const observer=new MutationObserver(records=>{if(applying)return;applying=true;for(const r of records){for(const node of r.addedNodes){if(node.nodeType===Node.TEXT_NODE)processNode(node,current,true);else if(node.nodeType===Node.ELEMENT_NODE){const w=document.createTreeWalker(node,NodeFilter.SHOW_TEXT);let c;while(c=w.nextNode())processNode(c,current,true);}}}applying=false;});
+observer.observe(document.body,{childList:true,subtree:true});
 })();
 </script></body></html>
