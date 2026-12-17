@@ -405,39 +405,59 @@ footer{scroll-margin-top:90px}
 }
 </style>
 <style id="nato-reference-final">
-:root{--bg:#050607;--card:#111315;--line:#4b3c12;--y:#f5bd00;--t:#f7f7f4}
-body{background:#050607;color:#f7f7f4}
-header#top{min-height:104px;padding:8px clamp(12px,4vw,62px);display:flex;flex-wrap:nowrap;align-items:center;gap:clamp(8px,1.4vw,22px);background:#030303;border-bottom:4px solid #e0ae00;box-shadow:0 5px 18px #000}
-.logo{flex:0 0 auto;margin:0;font:italic 900 clamp(25px,3vw,42px)/.92 'Barlow Condensed',sans-serif;letter-spacing:.01em}
-.logo .nato-compass{width:clamp(48px,6vw,76px);height:auto}.logo b{color:#f5bd00}
-.top-links{display:flex;align-items:center;justify-content:center;gap:clamp(8px,2vw,30px);flex:1;min-width:0}
-.top-links a{display:flex;align-items:center;gap:8px;white-space:nowrap;color:#f5f5f2;text-decoration:none;font-weight:800;font-size:clamp(13px,1.2vw,17px);padding:12px 10px;border-radius:4px}
-.top-links a:first-child{background:#f5bd00;color:#050505;padding-inline:20px}
-.language-wrap{display:flex;align-items:center;gap:5px;flex:0 0 auto;color:#f5bd00}
-#nato-language{background:#101315;color:#fff;border:1px solid #d7a900;border-radius:5px;padding:8px 9px;min-width:88px;font-weight:800}
-#q{display:none}#mb{flex:0 0 auto;margin:0;border:2px solid #d7a900;border-radius:8px;background:#050505;color:#f5bd00;font-weight:900;padding:10px 17px;white-space:nowrap}#cb{display:none}
-.hero{min-height:clamp(430px,43vw,660px);background-position:center 42%;background-size:cover;border-bottom:7px solid #dca900}
-.hero:before{background:linear-gradient(90deg,rgba(0,0,0,.28),rgba(0,0,0,.03) 70%),linear-gradient(0deg,rgba(0,0,0,.18),transparent 45%)}
-.hero-copy{display:none}
-.trust-strip{display:flex;align-items:center;justify-content:space-around;gap:0;min-height:82px;padding:10px clamp(12px,4vw,56px);background:#030303;border-top:2px solid #e0ae00;border-bottom:3px solid #d7a900}
-.trust-item{flex:1;display:flex;align-items:center;justify-content:center;gap:10px;min-height:48px;color:#f5bd00;font-weight:900;border-inline-end:2px solid #a77e00}
-.trust-icon{font-size:clamp(22px,2.5vw,34px)}.trust-item b{font:900 clamp(12px,1.35vw,19px)/1.05 'Barlow Condensed',sans-serif;letter-spacing:.02em}
-.wa{background:#f5bd00!important;color:#090909!important;border:0!important;border-radius:4px!important;font-weight:900!important;padding:13px 18px!important}
-#cats{background:#090909;border-top:2px solid #8f7000;border-bottom:2px solid #8f7000}main.grid{background:#08090a}
+/* Final reference layout: preserve original hero image and all shop/admin behavior. */
+:root{--bg:#050505!important;--card:#111!important;--line:#4b3c12!important;--y:#f5bd00!important;--t:#f7f7f4!important}
+html,body{background:#050505!important;color:#f7f7f4!important}
+header#top{position:sticky!important;top:0!important;z-index:20!important;min-height:104px!important;padding:8px clamp(12px,3.8vw,58px)!important;display:flex!important;flex-wrap:nowrap!important;align-items:center!important;gap:clamp(8px,1.3vw,22px)!important;background:#030303!important;border-bottom:4px solid #e2b000!important;box-shadow:0 5px 18px #000!important}
+header#top .logo{display:flex!important;flex:0 0 auto!important;align-items:center!important;gap:10px!important;margin:0 auto 0 0!important;font:italic 900 clamp(25px,3vw,42px)/.9 'Barlow Condensed',sans-serif!important;direction:ltr!important;color:#fff!important}
+header#top .logo .nato-compass{display:block!important;width:clamp(48px,6vw,76px)!important;height:auto!important;color:#fff!important}
+header#top .logo b{color:#f5bd00!important}
+header#top .top-links{display:flex!important;flex:1 1 auto!important;min-width:0!important;align-items:center!important;justify-content:center!important;gap:clamp(6px,1.6vw,25px)!important}
+header#top .top-links a{display:flex!important;align-items:center!important;justify-content:center!important;gap:7px!important;white-space:nowrap!important;padding:12px 10px!important;border-radius:3px!important;color:#f4f4f4!important;background:transparent!important;text-decoration:none!important;font-size:clamp(12px,1.2vw,17px)!important;font-weight:900!important}
+header#top .top-links a:first-child{background:#f5bd00!important;color:#050505!important;padding-inline:20px!important}
+header#top .language-wrap{display:flex!important;visibility:visible!important;opacity:1!important;flex:0 0 auto!important;align-items:center!important;gap:5px!important;color:#f5bd00!important}
+header#top #nato-language{display:block!important;visibility:visible!important;opacity:1!important;min-width:88px!important;padding:8px 9px!important;background:#101010!important;color:#fff!important;border:1px solid #d7a900!important;border-radius:4px!important}
+header#top #q{display:none!important}
+header#top #mb{display:block!important;flex:0 0 auto!important;margin:0!important;padding:11px 17px!important;background:#050505!important;color:#f5bd00!important;border:2px solid #d7a900!important;border-radius:8px!important;font-weight:900!important;white-space:nowrap!important}
+header#top #cb{display:none!important}
+.hero{position:relative!important;isolation:isolate!important;display:flex!important;align-items:center!important;justify-content:flex-end!important;min-height:clamp(440px,43vw,660px)!important;padding:clamp(16px,3vw,42px)!important;background-position:center 42%!important;background-size:cover!important;background-repeat:no-repeat!important;overflow:hidden!important;border-bottom:7px solid #dca900!important}
+.hero::before{content:""!important;position:absolute!important;inset:0!important;z-index:0!important;background:linear-gradient(90deg,rgba(0,0,0,.02) 0%,rgba(0,0,0,.03) 50%,rgba(0,0,0,.12) 100%)!important;pointer-events:none!important}
+.hero::after{content:none!important}
+.hero .hero-copy{position:relative!important;z-index:2!important;display:flex!important;flex-direction:column!important;align-items:center!important;justify-content:center!important;width:min(45%,610px)!important;max-width:610px!important;margin:0 2.5% 0 0!important;padding:12px!important;border:0!important;background:transparent!important;box-shadow:none!important;text-align:center!important;direction:ltr!important}
+.hero .hero-compass{display:block!important;width:clamp(105px,14vw,205px)!important;margin:0 auto 5px!important;color:#050505!important;filter:drop-shadow(0 1px 1px #fff8)!important}
+.hero .hero-compass svg{display:block!important;width:100%!important;height:auto!important}
+.hero .hero-copy h1{display:block!important;margin:0!important;color:#050505!important;font:1000 clamp(66px,9vw,138px)/.82 Arial,sans-serif!important;letter-spacing:-.07em!important;text-shadow:0 1px 2px #fff9!important}
+.hero .hero-tactical{display:block!important;margin-top:4px!important;color:#f5bd00!important;font:italic 1000 clamp(43px,6.5vw,98px)/.9 Arial,sans-serif!important;letter-spacing:-.04em!important;text-shadow:0 3px 8px #000!important}
+.hero .hero-tagline{display:inline-block!important;margin:13px auto 0!important;padding:6px 12px!important;background:rgba(0,0,0,.82)!important;color:#f5bd00!important;font:italic 900 clamp(12px,1.7vw,21px)/1.2 Arial,sans-serif!important;letter-spacing:.16em!important;text-shadow:none!important}
+.trust-strip{display:flex!important;align-items:center!important;justify-content:space-around!important;gap:0!important;min-height:84px!important;padding:9px clamp(8px,3vw,45px)!important;background:#030303!important;color:#f5bd00!important;border-top:2px solid #e0ae00!important;border-bottom:5px solid #d7a900!important;box-shadow:0 5px 18px #0009!important}
+.trust-strip .trust-item{display:flex!important;flex:1 1 0!important;min-width:0!important;min-height:52px!important;align-items:center!important;justify-content:center!important;gap:9px!important;padding:7px 10px!important;border:0!important;border-inline-end:2px solid #9b7600!important;text-align:center!important;color:#f5bd00!important}
+.trust-strip .trust-icon{font-size:clamp(23px,2.8vw,38px)!important;line-height:1!important;color:#f5bd00!important}
+.trust-strip .trust-item b{font:900 clamp(12px,1.35vw,18px)/1.1 Arial,sans-serif!important;letter-spacing:.02em!important;color:#f5bd00!important}
+.trust-strip .wa{position:static!important;display:inline-flex!important;flex:0 0 auto!important;align-items:center!important;justify-content:center!important;margin:0 0 0 12px!important;padding:12px 17px!important;background:#f5bd00!important;color:#050505!important;border:0!important;border-radius:2px!important;font-weight:900!important;white-space:nowrap!important}
+#cats{background:#090909!important;border-top:0!important;border-bottom:2px solid #8f7000!important}
+main.grid{background:#08090a!important}
 @media(max-width:760px){
- header#top{min-height:unset;display:grid;grid-template-columns:auto 1fr auto;gap:7px;padding:8px 10px}
- .logo{font-size:25px;gap:5px}.logo .nato-compass{width:42px}
- .top-links{grid-column:1/-1;grid-row:2;justify-content:space-between;gap:2px;width:100%;border-top:1px solid #5a460d;padding-top:6px}
- .top-links a{font-size:11px;gap:4px;padding:8px 5px}.top-links a:first-child{padding-inline:10px}
- .language-wrap{grid-column:2;grid-row:1;justify-self:center}
- #nato-language{min-width:76px;padding:7px 5px;font-size:12px}
- #mb{grid-column:3;grid-row:1;padding:8px 10px;font-size:12px}
- .hero{min-height:clamp(310px,88vw,470px);background-position:center center}
- .trust-strip{display:grid;grid-template-columns:1fr 1fr;gap:0;padding:8px 6px}
- .trust-item{justify-content:flex-start;padding:8px 7px;border-inline-end:0;border-bottom:1px solid #6c530d;gap:7px}
- .trust-item:nth-child(odd){border-inline-end:1px solid #6c530d}
- .trust-item b{font-size:12px}.trust-icon{font-size:22px}
- .trust-strip .wa{grid-column:1/-1;text-align:center;margin:7px 5px 2px}
+ header#top{display:grid!important;grid-template-columns:minmax(0,1fr) auto auto!important;grid-template-rows:auto auto!important;gap:6px!important;padding:8px 9px!important;min-height:0!important}
+ header#top .logo{grid-column:1!important;grid-row:1!important;font-size:24px!important;gap:5px!important}
+ header#top .logo .nato-compass{width:42px!important}
+ header#top .language-wrap{grid-column:2!important;grid-row:1!important;justify-self:center!important}
+ header#top #nato-language{min-width:76px!important;padding:7px 5px!important;font-size:12px!important}
+ header#top #mb{grid-column:3!important;grid-row:1!important;padding:8px 9px!important;font-size:12px!important}
+ header#top .top-links{grid-column:1/-1!important;grid-row:2!important;display:flex!important;justify-content:space-between!important;gap:1px!important;width:100%!important;padding-top:5px!important;border-top:1px solid #5a460d!important}
+ header#top .top-links a{font-size:11px!important;gap:3px!important;padding:7px 4px!important}
+ header#top .top-links a:first-child{padding-inline:8px!important}
+ .hero{min-height:clamp(320px,88vw,470px)!important;padding:8px 3px!important;background-position:34% center!important;background-size:cover!important}
+ .hero .hero-copy{width:47%!important;margin:0 1% 0 0!important;padding:3px!important}
+ .hero .hero-compass{width:clamp(65px,18vw,112px)!important;margin-bottom:4px!important}
+ .hero .hero-copy h1{font-size:clamp(46px,12.5vw,76px)!important}
+ .hero .hero-tactical{font-size:clamp(31px,8vw,51px)!important}
+ .hero .hero-tagline{margin-top:8px!important;padding:4px 5px!important;font-size:clamp(8px,2.25vw,12px)!important;letter-spacing:.07em!important}
+ .trust-strip{display:grid!important;grid-template-columns:1fr 1fr!important;gap:0!important;padding:7px 5px!important;min-height:0!important}
+ .trust-strip .trust-item{justify-content:flex-start!important;padding:8px 6px!important;gap:6px!important;border-inline-end:0!important;border-bottom:1px solid #6c530d!important}
+ .trust-strip .trust-item:nth-child(odd){border-inline-end:1px solid #6c530d!important}
+ .trust-strip .trust-item b{font-size:11px!important}
+ .trust-strip .trust-icon{font-size:21px!important}
+ .trust-strip .wa{grid-column:1/-1!important;margin:7px 5px 2px!important;text-align:center!important}
 }
 </style></head><body>
 <header id="top"><div class="logo"><svg class="nato-compass" width="58" height="58" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="38" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M50 3L57 43 97 50 57 57 50 97 43 57 3 50 43 43Z" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M50 9L55 45 91 50 55 55 50 91 45 55 9 50 45 45Z" fill="currentColor"/><path d="M50 9V91M9 50H91" stroke="#08090a" stroke-width="1.6"/></svg><span>NATO<br><b>TACTICAL</b></span></div>
