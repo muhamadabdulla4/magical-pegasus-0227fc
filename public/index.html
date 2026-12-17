@@ -120,6 +120,74 @@ footer span{padding:9px 18px;border-inline-start:1px solid #b58a00}
  footer span{padding:7px 8px;font-size:12px}
 }
 @media(max-width:360px){.logo{font-size:21px}.logo .nato-compass{width:36px;height:36px}}
+
+/* NATO Tactical screenshot-inspired design layer: visual styles only */
+header{
+ background:#050505!important;
+ border-bottom:3px solid #f5bd00!important;
+ box-shadow:0 8px 26px #000b!important;
+ min-height:86px!important;
+}
+.logo{font-size:clamp(28px,3vw,42px)!important;gap:10px!important}
+.logo b{color:#f5bd00!important}
+header button{border-radius:4px!important;font-weight:900!important}
+.y{background:#f5bd00!important;color:#050505!important;border:1px solid #f5bd00!important}
+.hero{
+ min-height:clamp(520px,55vw,740px)!important;
+ background-position:center 42%!important;
+ background-size:cover!important;
+ border-bottom:5px solid #f5bd00!important;
+ position:relative!important;
+ overflow:hidden!important;
+}
+.hero>div{
+ width:min(58%,700px)!important;
+ background:linear-gradient(90deg,rgba(0,0,0,.04),rgba(0,0,0,.72))!important;
+ border-inline-end:5px solid #f5bd00!important;
+ padding:clamp(18px,3vw,38px)!important;
+}
+.hero h1{font-size:clamp(54px,8.5vw,116px)!important;text-shadow:0 4px 20px #000!important}
+.hero p{font-size:clamp(16px,2vw,25px)!important;text-shadow:0 3px 12px #000!important}
+#cats{background:#08090a!important;border-bottom:2px solid #b88b00!important}
+#cats button{border-radius:3px!important;font-weight:800!important}
+.grid{background:#101113!important}
+.p{border-color:#4a3b13!important;border-radius:5px!important}
+.p button{border-radius:3px!important}
+footer{
+ background:#050505!important;
+ border-top:4px solid #f5bd00!important;
+ color:#f5bd00!important;
+ font-weight:900!important;
+}
+footer span{border-inline-start:1px solid #b58a00!important}
+.wa{border:2px solid #f5bd00!important;border-radius:4px!important;font-weight:900!important}
+@media(max-width:700px){
+ header{min-height:0!important;padding:10px 10px 12px!important;gap:8px!important}
+ .logo{font-size:24px!important;gap:6px!important}
+ .hero{
+  min-height:490px!important;
+  background-position:43% center!important;
+  background-size:cover!important;
+ }
+ .hero>div{
+  width:100%!important;
+  padding:16px 13px!important;
+  background:linear-gradient(90deg,rgba(0,0,0,.05),rgba(0,0,0,.78))!important;
+  border-inline-end:4px solid #f5bd00!important;
+ }
+ .hero h1{font-size:clamp(43px,11vw,68px)!important}
+ .hero p{font-size:15px!important}
+ #cats{padding:8px!important;gap:6px!important}
+ .grid{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:8px!important;padding:9px!important}
+ .p{min-width:0!important}
+ footer{gap:6px!important;padding:12px 8px 90px!important}
+ footer span{font-size:11px!important;padding:6px 7px!important}
+}
+@media(max-width:360px){
+ .logo{font-size:21px!important}
+ .hero{min-height:440px!important}
+ .grid{gap:6px!important;padding:7px!important}
+}
 </style><style id="nato-tactical-visual-finish">
 /* Presentation-only finish: preserve all existing HTML, data, and JavaScript. */
 :root{--bg:#080a0b;--card:#15191b;--line:#343a3c;--y:#f2b900;--t:#f5f5f2;--m:#b8bbb8}
